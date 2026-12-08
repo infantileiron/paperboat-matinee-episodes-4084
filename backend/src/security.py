@@ -58,3 +58,13 @@ def require_role(role):
             raise HTTPException(403, f"Role required: {role}")
         return actor
     return authorize
+
+
+def require_roles(*roles):
+    allowed = set(roles)
+
+    def authorize(actor=Depends(identity)):
+        if actor["role"] not in allowed:
+            raise HTTPException(403, f"Role required: {' or '.join(roles)}")
+        return actor
+    return authorize

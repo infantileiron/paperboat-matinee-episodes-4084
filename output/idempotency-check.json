@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-08",
+  "artifacts": {},
+  "v1": {
+    "segments": [
+      {
+        "key": "FG-01::PM-02",
+        "start": "08:40",
+        "end": "08:45",
+        "basis": [
+          "PM-02"
+        ]
+      },
+      {
+        "key": "FG-01::PM-03",
+        "start": "08:50",
+        "end": "08:55",
+        "basis": [
+          "PM-03"
+        ]
+      },
+      {
+        "key": "MG-01::PM-05",
+        "start": "08:55",
+        "end": "09:00",
+        "basis": [
+          "PM-05"
+        ]
+      }
+    ],
+    "orders": [
+      "2026-12-08::FG-01::PM-02",
+      "2026-12-08::FG-01::PM-03",
+      "2026-12-08::MG-01::PM-05"
+    ],
+    "pm02_status": "in_progress"
+  },
+  "v2": {
+    "segments": [
+      {
+        "key": "FG-01::PM-02",
+        "start": "08:40",
+        "end": "08:55",
+        "basis": [
+          "PM-02",
+          "PM-09",
+          "PM-03"
+        ]
+      },
+      {
+        "key": "FG-02::PM-10",
+        "start": "09:05",
+        "end": "09:10",
+        "basis": [
+          "PM-10"
+        ]
+      },
+      {
+        "key": "MG-01::PM-05",
+        "start": "08:55",
+        "end": "09:05",
+        "basis": [
+          "PM-05",
+          "PM-08"
+        ]
+      }
+    ],
+    "first_reconcile": {
+      "created": [
+        "2026-12-08::FG-02::PM-10"
+      ],
+      "updated": [
+        "2026-12-08::FG-01::PM-02",
+        "2026-12-08::MG-01::PM-05"
+      ],
+      "revoked": [
+        "2026-12-08::FG-01::PM-03"
+      ],
+      "unchanged": []
+    },
+    "rerun": {
+      "created": [],
+      "updated": [],
+      "revoked": [],
+      "unchanged": [
+        "2026-12-08::FG-01::PM-02",
+        "2026-12-08::FG-02::PM-10",
+        "2026-12-08::MG-01::PM-05"
+      ],
+      "idempotent": true
+    },
+    "diff": {
+      "added_count": 1,
+      "changed_count": 2,
+      "revoked_count": 1,
+      "added": [
+        {
+          "row_key": "FG-02::PM-10",
+          "entrance": "FG-02",
+          "entrance_name": "二号固定扶栏入口",
+          "time": {
+            "start_time": "09:05",
+            "end_time": "09:10",
+            "basis_window_ids": [
+              "PM-10"
+            ]
+          }
+        }
+      ],
+      "changed": [
+        {
+          "row_key": "FG-01::PM-02",
+          "entrance": "FG-01",
+          "entrance_name": "固定扶栏入口",
+          "before": {
+            "start_time": "08:40",
+            "end_time": "08:45",
+            "basis_window_ids": [
+              "PM-02"
+            ]
+          },
+          "after": {
+            "start_time": "08:40",
+            "end_time": "08:55",
+            "basis_window_ids": [
+              "PM-02",
+              "PM-09",
+              "PM-03"
+            ]
+          },
+          "reason": "补录相邻窗口后时段起止/依据窗口更新"
+        },
+        {
+          "row_key": "MG-01::PM-05",
+          "entrance": "MG-01",
+          "entrance_name": "移动引导入口",
+          "before": {
+            "start_time": "08:55",
+            "end_time": "09:00",
+            "basis_window_ids": [
+              "PM-05"
+            ]
+          },
+          "after": {
+            "start_time": "08:55",
+            "end_time": "09:05",
+            "basis_window_ids": [
+              "PM-05",
+              "PM-08"
+            ]
+          },
+          "reason": "补录相邻窗口后时段起止/依据窗口更新"
+        }
+      ],
+      "revoked": [
+        {
+          "row_key": "FG-01::PM-03",
+          "entrance": "FG-01",
+          "entrance_name": "固定扶栏入口",
+          "time": {
+            "start_time": "08:50",
+            "end_time": "08:55",
+            "basis_window_ids": [
+              "PM-03"
+            ]
+          },
+          "basis_window_ids": [
+            "PM-03"
+          ],
+          "order_no": "DO-20261208-FG-01-PM-03",
+          "order_status": "revoked",
+          "order_status_label": "已撤销",
+          "merged_into": null,
+          "reason": "当前版本不再包含该时段",
+          "start_time": "08:50",
+          "end_time": "08:55",
+          "segment_key": "FG-01::PM-03",
+          "window_count": 1,
+          "change": "revoked",
+          "change_label": "撤销",
+          "assignee": null
+        }
+      ]
+    },
+    "pm02_status_after_merge": "in_progress",
+    "pm02_assignee": "值守员·林澈（已到场签到）",
+    "pm03_status": "revoked",
+    "fg01_active_order_keys": [
+      "2026-12-08::FG-01::PM-02"
+    ]
+  },
+  "immutability": {
+    "v1_csv_unchanged": true,
+    "v1_sha256": "65ac4e416b32072e01a03b8d283b661a2508fcfffcbcb3d53ce0d74cd0d5ddb6"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "service_date": "2026-12-08",
+  "version_no": 2,
+  "version_label": "V2",
+  "batch_id": "batch-2-supplement-pm09",
+  "issued_by": "reviewer@demo.local",
+  "issued_at": "2026-12-08T09:22:00+08:00",
+  "note": "九点后补录 PM-09 等迟到窗口；PM-02/PM-09/PM-03 相邻并段",
+  "rows": [
+    {
+      "row_key": "FG-01::PM-02",
+      "segment_key": "FG-01::PM-02",
+      "entrance": "FG-01",
+      "entrance_name": "固定扶栏入口",
+      "service_date": "2026-12-08",
+      "start_time": "08:40",
+      "end_time": "08:55",
+      "start_at": "2026-12-08T08:40:00+08:00",
+      "end_at": "2026-12-08T08:55:00+08:00",
+      "window_count": 3,
+      "basis_window_ids": [
+        "PM-02",
+        "PM-09",
+        "PM-03"
+      ],
+      "basis_windows_text": "PM-02、PM-09、PM-03",
+      "anchor_record_id": "PM-02",
+      "order_id": "130692d5d5cc1820ced4e0ec4b7899fd",
+      "order_key": "2026-12-08::FG-01::PM-02",
+      "order_no": "DO-20261208-FG-01-PM-02",
+      "order_status": "in_progress",
+      "order_status_label": "处理中",
+      "assignee": "值守员·林澈（已到场签到）",
+      "arrival_note": "已到 PM-02 入口，回看提示牌并检查读码机位",
+      "reasons": [
+        "读码 p90 1120ms、重扫 15 次，指向入口提示牌/机位",
+        "九点后补录迟到窗口：读码时延尖峰、重扫增多",
+        "回执 p90 1100ms，需复查链路回执"
+      ],
+      "change": "changed_time",
+      "change_label": "改时"
+    },
+    {
+      "row_key": "FG-02::PM-10",
+      "segment_key": "FG-02::PM-10",
+      "entrance": "FG-02",
+      "entrance_name": "二号固定扶栏入口",
+      "service_date": "2026-12-08",
+      "start_time": "09:05",
+      "end_time": "09:10",
+      "start_at": "2026-12-08T09:05:00+08:00",
+      "end_at": "2026-12-08T09:10:00+08:00",
+      "window_count": 1,
+      "basis_window_ids": [
+        "PM-10"
+      ],
+      "basis_windows_text": "PM-10",
+      "anchor_record_id": "PM-10",
+      "order_id": "91870826ab11ceda64140489a0e52942",
+      "order_key": "2026-12-08::FG-02::PM-10",
+      "order_no": "DO-20261208-FG-02-PM-10",
+      "order_status": "pending",
+      "order_status_label": "待处理",
+      "assignee": null,
+      "arrival_note": null,
+      "reasons": [
+        "九点后补录：新入口读码异常"
+      ],
+      "change": "new",
+      "change_label": "新增"
+    },
+    {
+      "row_key": "MG-01::PM-05",
+      "segment_key": "MG-01::PM-05",
+      "entrance": "MG-01",
+      "entrance_name": "移动引导入口",
+      "service_date": "2026-12-08",
+      "start_time": "08:55",
+      "end_time": "09:05",
+      "start_at": "2026-12-08T08:55:00+08:00",
+      "end_at": "2026-12-08T09:05:00+08:00",
+      "window_count": 2,
+      "basis_window_ids": [
+        "PM-05",
+        "PM-08"
+      ],
+      "basis_windows_text": "PM-05、PM-08",
+      "anchor_record_id": "PM-05",
+      "order_id": "9b35d5ceff411695019217359128ee9f",
+      "order_key": "2026-12-08::MG-01::PM-05",
+      "order_no": "DO-20261208-MG-01-PM-05",
+      "order_status": "pending",
+      "order_status_label": "待处理",
+      "assignee": null,
+      "arrival_note": null,
+      "reasons": [
+        "回执链路时延偏高，保留补参考任务",
+        "补录：回执时延持续偏高，与 PM-05 相邻"
+      ],
+      "change": "changed_time",
+      "change_label": "改时"
+    }
+  ],
+  "revoked_rows": [
+    {
+      "row_key": "FG-01::PM-03",
+      "entrance": "FG-01",
+      "entrance_name": "固定扶栏入口",
+      "time": {
+        "start_time": "08:50",
+        "end_time": "08:55",
+        "basis_window_ids": [
+          "PM-03"
+        ]
+      },
+      "basis_window_ids": [
+        "PM-03"
+      ],
+      "order_no": "DO-20261208-FG-01-PM-03",
+      "order_status": "revoked",
+      "order_status_label": "已撤销",
+      "merged_into": null,
+      "reason": "当前版本不再包含该时段",
+      "start_time": "08:50",
+      "end_time": "08:55",
+      "segment_key": "FG-01::PM-03",
+      "window_count": 1,
+      "change": "revoked",
+      "change_label": "撤销",
+      "assignee": null
+    }
+  ],
+  "diff": {
+    "added_count": 1,
+    "changed_count": 2,
+    "revoked_count": 1,
+    "added": [
+      {
+        "row_key": "FG-02::PM-10",
+        "entrance": "FG-02",
+        "entrance_name": "二号固定扶栏入口",
+        "time": {
+          "start_time": "09:05",
+          "end_time": "09:10",
+          "basis_window_ids": [
+            "PM-10"
+          ]
+        }
+      }
+    ],
+    "changed": [
+      {
+        "row_key": "FG-01::PM-02",
+        "entrance": "FG-01",
+        "entrance_name": "固定扶栏入口",
+        "before": {
+          "start_time": "08:40",
+          "end_time": "08:45",
+          "basis_window_ids": [
+            "PM-02"
+          ]
+        },
+        "after": {
+          "start_time": "08:40",
+          "end_time": "08:55",
+          "basis_window_ids": [
+            "PM-02",
+            "PM-09",
+            "PM-03"
+          ]
+        },
+        "reason": "补录相邻窗口后时段起止/依据窗口更新"
+      },
+      {
+        "row_key": "MG-01::PM-05",
+        "entrance": "MG-01",
+        "entrance_name": "移动引导入口",
+        "before": {
+          "start_time": "08:55",
+          "end_time": "09:00",
+          "basis_window_ids": [
+            "PM-05"
+          ]
+        },
+        "after": {
+          "start_time": "08:55",
+          "end_time": "09:05",
+          "basis_window_ids": [
+            "PM-05",
+            "PM-08"
+          ]
+        },
+        "reason": "补录相邻窗口后时段起止/依据窗口更新"
+      }
+    ],
+    "revoked": [
+      {
+        "row_key": "FG-01::PM-03",
+        "entrance": "FG-01",
+        "entrance_name": "固定扶栏入口",
+        "time": {
+          "start_time": "08:50",
+          "end_time": "08:55",
+          "basis_window_ids": [
+            "PM-03"
+          ]
+        },
+        "basis_window_ids": [
+          "PM-03"
+        ],
+        "order_no": "DO-20261208-FG-01-PM-03",
+        "order_status": "revoked",
+        "order_status_label": "已撤销",
+        "merged_into": null,
+        "reason": "当前版本不再包含该时段",
+        "start_time": "08:50",
+        "end_time": "08:55",
+        "segment_key": "FG-01::PM-03",
+        "window_count": 1,
+        "change": "revoked",
+        "change_label": "撤销",
+        "assignee": null
+      }
+    ]
+  },
+  "entrance_summary": {
+    "FG-01": {
+      "entrance_name": "固定扶栏入口",
+      "segments": 1,
+      "in_progress": 1,
+      "pending": 0,
+      "done": 0,
+      "new": 0,
+      "changed_time": 1
+    },
+    "FG-02": {
+      "entrance_name": "二号固定扶栏入口",
+      "segments": 1,
+      "in_progress": 0,
+      "pending": 1,
+      "done": 0,
+      "new": 1,
+      "changed_time": 0
+    },
+    "MG-01": {
+      "entrance_name": "移动引导入口",
+      "segments": 1,
+      "in_progress": 0,
+      "pending": 1,
+      "done": 0,
+      "new": 0,
+      "changed_time": 1
+    }
+  },
+  "generated_by": "paperboat-matinee-handoff"
+}
